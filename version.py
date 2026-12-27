@@ -1,8 +1,5 @@
-"""
-Expose version
-"""
+import cv2
 
-from __future__ import annotations
 
-__version__ = "3.5.3"
-VERSION = __version__.split(".")
+def get_ocv_version():
+    return getattr(cv2, "__version__", "unavailable")
