@@ -1,3 +1,5 @@
-from .cli import main
+import sys
+from fontTools.merge import main
 
-main()
+if __name__ == "__main__":
+    sys.exit(main())
